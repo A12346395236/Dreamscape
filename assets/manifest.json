@@ -1,0 +1,52 @@
+{
+  "ribbon-upper-left": {
+    "width": 680,
+    "height": 435,
+    "bytes": 24246
+  },
+  "ribbon-upper-right": {
+    "width": 560,
+    "height": 682,
+    "bytes": 32958
+  },
+  "ribbon-lower": {
+    "width": 1100,
+    "height": 346,
+    "bytes": 52308
+  },
+  "purple-left": {
+    "width": 380,
+    "height": 686,
+    "bytes": 23330
+  },
+  "purple-upper": {
+    "width": 700,
+    "height": 590,
+    "bytes": 32370
+  },
+  "purple-loop": {
+    "width": 760,
+    "height": 425,
+    "bytes": 46718
+  },
+  "star-tall": {
+    "width": 260,
+    "height": 301,
+    "bytes": 13500
+  },
+  "star-left": {
+    "width": 240,
+    "height": 235,
+    "bytes": 10816
+  },
+  "star-right": {
+    "width": 230,
+    "height": 249,
+    "bytes": 13010
+  },
+  "heart": {
+    "width": 280,
+    "height": 241,
+    "bytes": 13504
+  }
+}
